@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1260-shift-2d-grid) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1406-stone-game-iii) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0771-jewels-and-stones) |
 | [1096-brace-expansion-ii](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1096-brace-expansion-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -593,6 +595,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0303-range-sum-query-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |

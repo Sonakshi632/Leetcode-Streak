@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1202-smallest-string-with-swaps) |
+| [1207-unique-number-of-occurrences](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1207-unique-number-of-occurrences) |
 | [1254-number-of-closed-islands](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1260-shift-2d-grid) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1352-product-of-the-last-k-numbers) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0771-jewels-and-stones) |
 | [1096-brace-expansion-ii](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1202-smallest-string-with-swaps) |
+| [1207-unique-number-of-occurrences](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1207-unique-number-of-occurrences) |
 | [1357-apply-discount-every-n-orders](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |

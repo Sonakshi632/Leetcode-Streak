@@ -303,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0301-remove-invalid-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0392-is-subsequence) |
 | [0451-sort-characters-by-frequency](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0678-valid-parenthesis-string) |
 | [0771-jewels-and-stones](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0771-jewels-and-stones) |
@@ -528,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0198-house-robber) |
+| [0392-is-subsequence](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0392-is-subsequence) |
 | [0486-predict-the-winner](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0877-stone-game) |
@@ -601,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0349-intersection-of-two-arrays) |
+| [0392-is-subsequence](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |

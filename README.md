@@ -377,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -422,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0901-online-stock-span) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2104-sum-of-subarray-ranges](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -702,6 +704,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0303-range-sum-query-immutable) |
+| [0901-online-stock-span](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
@@ -828,6 +831,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1352-product-of-the-last-k-numbers) |
 ## Rolling Hash
 |  |

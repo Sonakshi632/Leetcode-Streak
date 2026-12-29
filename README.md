@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0643-maximum-average-subarray-i) |
+| [0739-daily-temperatures](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0739-daily-temperatures) |
 | [0835-image-overlap](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0877-stone-game) |
 | [1004-max-consecutive-ones-iii](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1004-max-consecutive-ones-iii) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0678-valid-parenthesis-string) |
+| [0739-daily-temperatures](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1021-remove-outermost-parentheses) |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0739-daily-temperatures](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/0739-daily-temperatures) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2104-sum-of-subarray-ranges](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Sonakshi632/Leetcode-Streak/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
